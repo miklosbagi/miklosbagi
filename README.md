@@ -4,8 +4,6 @@
 >   
 > Frank Herbert, Dune, 1965
 
-# Miklos Bagi
-
 I build developer tools and test infrastructure. At 90POE, I work on
 maritime software that runs ashore and aboard vessels.
 
