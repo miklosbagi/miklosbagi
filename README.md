@@ -4,49 +4,42 @@
 >   
 > Frank Herbert, Dune, 1965
 
-## 👋 Welcome
+# Miklos Bagi
 
-I build software quality systems and processes that hold up under real world pressure. Whether that’s mobile apps with millions of users, or microservices running on vessels in the middle of the ocean.
+I build developer tools and test infrastructure. At 90POE, I work on
+maritime software that runs ashore and aboard vessels.
 
-I’m currently a Lead Quality Engineer at Ninety Percent of Everything (90POE), working in maritime tech. My focus is where testing meets infrastructure: TestOps, resilience, and CI/CD pipelines that don’t flinch under pressure.
+## What I work on
 
-Over the years, I’ve led QA and test strategy for media giants (Disney, ABC News, ESPN, NatGeo, Marvel) to modern remote-first platforms. Whether it’s building fault-tolerant environments, simulating unstable networks, or writing tools that make teams faster and safer—I aim to spot issues before they become postmortems.
+I designed and built internal systems that let one quality engineer design,
+build, and run tests across more than 50 services in over 10 code
+repositories. AI agents help work out what a change affects and which
+tests need to be added or updated. The work spans unit and service tests
+in CI, API and UI smoke checks, Playwright, and Maestro.
 
-Above all, I help tech leaders and teams avoid getting bitten by retroactive spiders—so they don’t end up as [Captain Hindsight](https://youtu.be/ulEImZvlVno). 
+A vessel can lose its connection halfway through syncing with shore. I
+built a simulator that lets us drop the connection on purpose, bring it
+back, and see what the software does. I also automated Windows installer
+and upgrade tests on a vessel test rig.
 
-### 🔧 What I work on
-- AI assisted test coverage analysis on all test pyramid layers
-- Automated requirements analysis & test casing using atlassian-mcp and smartbear-mcp
-- Microservices testing (mocks, stubs, chaos simulations)
-- Shift-left quality strategy & hands-on automation
-- Test infrastructure embedded in CI/CD pipelines (TestOps)
-- System resilience in high-latency, low-connectivity environments (think: open ocean)
-- Custom tooling (e.g., VirusTotal integration for binary scans in CI)
-- Daily stack: Go, gRPC, Docker, Kubernetes, AWS
+Before 90POE, I led a 36-person quality and productivity engineering team
+across five locations at Disney. My work there included ABC News mobile
+and DisneyLife.
 
-### 🛰️ Recent roles:
+## Public projects
 
-- 90POE – Maritime systems QA leadership (2023–now)
-- DMED / Disney – QA & productivity engineering across streaming apps, internal tools, and automation platforms (2011–2022)
-- ABC News – Led QA for mobile coverage of the 2020 U.S. Elections
-- DisneyLife / Disney+ prototype – QA strategy & hybrid internal/external test frameworks
+- [haci](https://github.com/miklosbagi/haci) adds custom CA certificates
+  to Home Assistant OS.
+- [ca-init-container](https://github.com/miklosbagi/ca-init-container)
+  sets up CA certificates for containers.
+- [gluetrans](https://github.com/miklosbagi/gluetrans) keeps Transmission’s
+  peer port in sync with Gluetun.
 
-With 20+ years in software quality, test strategy, and engineering leadership, I’ve helped teams across diverse industries build reliable, high-quality software. My experience spans hands-on test automation, infrastructure, performance engineering, and guiding teams through complex technical environments.  
+## Get in touch
 
-### 🧪 I believe in:
-- AI is turbocharging humanity 🚀 
-- Automation that adds confidence—not just coverage
-- Resilience as a mindset, not just a test suite
-- Infrastructure that makes testing frictionless
-- Collaboration over gatekeeping
+If your team built an app for scheduling, quoting, or running day-to-day
+operations and is about to rely on it, I’m interested in short,
+independent testing engagements. I start with the workflows your team
+can’t afford to lose.
 
-### 🛠️ Outside of work:
-- Self-hosted homelab (10GbE, Zigbee, MQTT, PKI, Home Assistant)
-- Automating workflows and testing weird edge cases
-- Always tinkering, always learning
-
-If it breaks, I want to know how—and why—before users do.
-
-### 🤝 Let’s Connect  
-
-I enjoy working on challenging software quality problems and exploring better ways to test and build resilient systems. If you're interested in discussing ideas or potential collaboration, feel free to connect via [LinkedIn](https://www.linkedin.com/in/miklosbagi/).  
+[LinkedIn](https://www.linkedin.com/in/miklosbagi/)
